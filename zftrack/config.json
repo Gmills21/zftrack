@@ -1,0 +1,11 @@
+{
+  "background": {"percentile": 80, "samples": 60},
+  "blur": 1.0,
+  "detector": {"n_angles": 24, "min_score": 0.6, "min_eye": 0.6, "nms_px": 14, "contrast_floor": 0.04,
+               "body_len": 60, "body_half_width": 8, "body_max": 0.85, "body_max_other": 0.65, "reverse_deg": 20},
+  "nearest": {"max_step": 60, "max_missing_s": 0.6, "confirm_hits": 8},
+  "tracker": {"noise": 1.0, "spread_per_s": 8, "tail": 1.0, "glide": true, "glide_tau_s": 0.16,
+              "gate_floor": 15, "max_speed_per_s": 2500, "gate_cap": 180, "miss_cost": 10,
+              "confirm_hits": 8, "tentative_missing_s": 0.05, "max_missing_s": 0.6,
+              "overlap": 25, "ambiguity_margin": 1.0, "fragment_on_ambiguity": true}
+}

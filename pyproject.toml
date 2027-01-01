@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zftrack"
+version = "0.1.0"
+description = "Tracking several similar animals: head detection, identity association and uncertainty flags, with an artificial demo"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "opencv-python-headless>=4.8", "pillow>=10"]
+
+[project.scripts]
+zftrack = "zftrack.__main__:main"
+
+[tool.setuptools]
+packages = ["zftrack"]
+
+[tool.setuptools.package-data]
+zftrack = ["config.json"]
